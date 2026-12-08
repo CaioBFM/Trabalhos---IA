@@ -1,0 +1,6 @@
+cenario,descricao,tamanho_populacao,numero_geracoes,taxa_crossover,taxa_mutacao,tamanho_torneio,elitismo,alpha,sigma,numero_execucoes,semente_inicial,semente_final,tolerancia
+A,Mutação baixa,30,100,0.8,0.01,3,1,0.5,1.0,30,42,71,0.001
+B,Referência,30,100,0.8,0.05,3,1,0.5,1.0,30,42,71,0.001
+C,Mutação alta,30,100,0.8,0.2,3,1,0.5,1.0,30,42,71,0.001
+D,População pequena,10,100,0.8,0.05,3,1,0.5,1.0,30,42,71,0.001
+E,População grande,100,100,0.8,0.05,3,1,0.5,1.0,30,42,71,0.001
